@@ -1,0 +1,49 @@
+[
+  {
+    "id": "guide-IA-complet",
+    "title": "Guide IA Complet",
+    "description": "Guide pratique pour maîtriser le PROMPTING EN IA.",
+    "price": 3000 ,
+    "format": "PDF + ressources",
+    "duration": "2h de lecture",
+    "level": "Débutant à intermédiaire",
+    "usefulFor": "Entrepreneurs, marketeurs, freelances souhaitant améliorer leur visibilité en ligne",
+    "notUsefulFor": "Experts SEO confirmés, entreprises sans site web",
+    "content": [
+      "Introduction à l'ingénierie des prompts",
+      "Principes fondamentaux du prompting",
+      "Prompts optimisés Marketing-ventes",
+      "Prompts optimisés Code et développement",
+      "Stratégie spécifications IA"
+    ],
+    "externalLink": "https://fzavlrij.mychariow.shop/prd_km0agh"
+  },
+  {
+    "id": "freelance-debutant-e-commerce",
+    "title": "Guide de freelance pour débutant en e-commerce",
+    "description": "Système complet pour planifier et organiser votre contenu marketing sur 12 mois.",
+  
+    
+    "duration": "Modèle réutilisable",
+    "level": "Tous niveaux",
+    "usefulFor": "Entreprises, agences, créateurs de contenu",
+    "notUsefulFor": "Projets sans stratégie de contenu définie",
+   
+    
+    "externalLink": "https://fzavlrij.mychariow.shop/prd_39gp7m"
+  },
+  {
+    "id": "formation-instagram-tiktok-ads",
+    "title": "Formation Tiktok Ads Complète",
+    "description": "Maîtrisez les campagnes publicitaires Meta et tiktok de A à Z. Théorie et pratique.",
+    "price": 79,
+    "format": "Vidéo + PDF + exercices",
+    
+    "level": "Intermédiaire",
+    "usefulFor": "Marketeurs, entrepreneurs, agences",
+    "notUsefulFor": "Débutants complets sans notions de marketing digital",
+    
+    
+    "externalLink": "https://fzavlrij.mychariow.shop/prd_mi7pa6"
+  }
+]

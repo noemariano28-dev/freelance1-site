@@ -1,0 +1,111 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = "Noé Mariano - Consultant Marketing Digital";
+const description = "Expertise en marketing digital : SEO, SEA, réseaux sociaux. Stratégies data-driven pour croissance durable. Produits digitaux et consulting freelance.";
+---
+
+<Layout title={title} description={description}>
+  <section class="bg-gradient-to-br from-blue-50 to-indigo-100 py-20">
+    <div class="container">
+      <div class="max-w-4xl mx-auto text-center">
+        <h1 class="text-5xl font-bold text-gray-900 mb-6">
+          Marketing Digital <span class="text-blue-600">Efficace</span>
+        </h1>
+        <p class="text-xl text-gray-600 mb-8 leading-relaxed">
+          Stratégies concrètes et mesurables pour développer votre business en ligne.
+          Pas de promesses miracles, juste des méthodes éprouvées basées sur les données.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a href="/services" class="btn">Voir les services</a>
+          <a href="/products" class="btn bg-white text-blue-600 border border-blue-600 hover:bg-blue-50">Accéder aux ressources</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container">
+      <div class="max-w-4xl mx-auto">
+        <h2 class="text-3xl font-bold text-gray-900 mb-12 text-center">Segmentation claire</h2>
+        <div class="grid md:grid-cols-2 gap-12">
+          <div class="bg-gray-50 p-8 rounded-lg">
+            <h3 class="text-2xl font-semibold text-gray-900 mb-4">Freelance</h3>
+            <p class="text-gray-600 mb-6">
+              Accompagnement personnalisé pour entreprises souhaitant externaliser leur marketing digital.
+              Audit, stratégie, mise en œuvre et optimisation continue.
+            </p>
+            <ul class="text-gray-600 space-y-2 mb-6">
+              <li>• Audit marketing complet</li>
+              <li>• Stratégie SEO/SEA sur mesure</li>
+              <li>• Gestion réseaux sociaux</li>
+              <li>• Reporting mensuel détaillé</li>
+            </ul>
+            <a href="/services" class="text-blue-600 font-semibold hover:underline">En savoir plus →</a>
+          </div>
+
+          <div class="bg-blue-50 p-8 rounded-lg">
+            <h3 class="text-2xl font-semibold text-gray-900 mb-4">Produits Digitaux</h3>
+            <p class="text-gray-600 mb-6">
+              Ressources autonomes pour entrepreneurs et marketeurs souhaitant monter en compétences.
+              Guides pratiques, templates, formations accessibles immédiatement.
+            </p>
+            <ul class="text-gray-600 space-y-2 mb-6">
+              <li>• Guide SEO complet</li>
+              <li>• Template calendrier éditorial</li>
+              <li>• Formation Google Ads</li>
+              <li>• Mises à jour régulières</li>
+            </ul>
+            <a href="/products" class="text-blue-600 font-semibold hover:underline">Voir les produits →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-gray-50">
+    <div class="container">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-gray-900 mb-8">Problèmes traités</h2>
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-900 mb-3">Visibilité inexistante</h3>
+            <p class="text-gray-600 text-sm">
+              Site web invisible sur Google, absence de trafic qualifié malgré les efforts.
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-900 mb-3">Publicité inefficace</h3>
+            <p class="text-gray-600 text-sm">
+              Campagnes Google Ads qui coûtent cher sans générer de conversions réelles.
+            </p>
+          </div>
+          <div class="bg-white p-6 rounded-lg shadow-sm">
+            <h3 class="text-lg font-semibold text-gray-900 mb-3">Contenu stérile</h3>
+            <p class="text-gray-600 text-sm">
+              Publications sur les réseaux qui n'engagent pas l'audience cible.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-16 bg-white">
+    <div class="container">
+      <div class="max-w-4xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-gray-900 mb-8">Approche factuelle</h2>
+        <div class="bg-blue-50 p-8 rounded-lg">
+          <p class="text-lg text-gray-700 mb-6">
+            Chaque recommandation est basée sur des données mesurables : analytics, tests A/B,
+            benchmarks sectoriels. Pas d'intuition, que des faits.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="/method" class="btn">Comprendre la méthode</a>
+            <a href="/about" class="btn bg-white text-blue-600 border border-blue-600 hover:bg-blue-50">À propos</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>

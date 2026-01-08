@@ -1,0 +1,80 @@
+---
+export interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{title}</title>
+  <meta name="description" content={description}>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Noé Mariano",
+      "email": "noemariano28@gmail.com",
+      "jobTitle": "Consultant Marketing Digital",
+      "url": "https://votre-domaine.com"
+    }
+  </script>
+  <link rel="stylesheet" href="/src/styles/global.css">
+</head>
+<body class="bg-gray-50">
+  <header class="bg-white shadow-sm">
+    <nav class="container py-4">
+      <div class="flex justify-between items-center">
+        <a href="/" class="text-xl font-bold text-gray-900">Noé Mariano</a>
+        <ul class="flex space-x-6">
+          <li><a href="/" class="text-gray-700 hover:text-blue-600">Accueil</a></li>
+          <li><a href="/services" class="text-gray-700 hover:text-blue-600">Services</a></li>
+          <li><a href="/products" class="text-gray-700 hover:text-blue-600">Produits</a></li>
+          <li><a href="/method" class="text-gray-700 hover:text-blue-600">Méthode</a></li>
+          <li><a href="/about" class="text-gray-700 hover:text-blue-600">À propos</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="min-h-screen">
+    <slot />
+  </main>
+
+  <footer class="bg-gray-900 text-white py-8">
+    <div class="container">
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Contact</h3>
+          <p class="text-gray-300">noemariano28@gmail.com</p>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Services</h3>
+          <ul class="text-gray-300 space-y-2">
+            <li><a href="/services" class="hover:text-white">Consulting Marketing Digital</a></li>
+            <li><a href="/products" class="hover:text-white">Ressources Digitales</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="text-lg font-semibold mb-4">Légal</h3>
+          <ul class="text-gray-300 space-y-2">
+            <li><a href="/legal" class="hover:text-white">Mentions légales</a></li>
+            <li><a href="/privacy" class="hover:text-white">Politique de confidentialité</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+        <p>&copy; 2024 Noé Mariano. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

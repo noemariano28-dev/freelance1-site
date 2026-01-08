@@ -1,0 +1,75 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const title = "Politique de confidentialité - Noé Mariano";
+const description = "Politique de confidentialité du site web de Noé Mariano. Protection des données personnelles et droits des utilisateurs.";
+---
+
+<Layout title={title} description={description}>
+  <section class="bg-white py-16">
+    <div class="container">
+      <div class="max-w-4xl">
+        <h1 class="text-4xl font-bold text-gray-900 mb-8">Politique de confidentialité</h1>
+
+        <div class="prose prose-lg max-w-none">
+          <p class="text-gray-600 mb-8">
+            Dernière mise à jour : {new Date().toLocaleDateString('fr-FR')}
+          </p>
+
+          <h2>Collecte des données</h2>
+          <p>
+            Ce site ne collecte pas de données personnelles sans votre consentement explicite.
+            Les seules données collectées sont celles que vous fournissez volontairement via les formulaires de contact.
+          </p>
+
+          <h2>Utilisation des données</h2>
+          <p>
+            Les données collectées sont utilisées uniquement pour :
+          </p>
+          <ul>
+            <li>Répondre à vos demandes d'information</li>
+            <li>Vous contacter dans le cadre d'une collaboration professionnelle</li>
+            <li>Améliorer nos services</li>
+          </ul>
+
+          <h2>Partage des données</h2>
+          <p>
+            Vos données ne sont jamais vendues, louées ou partagées avec des tiers,
+            sauf obligation légale ou avec votre consentement explicite.
+          </p>
+
+          <h2>Cookies</h2>
+          <p>
+            Ce site n'utilise pas de cookies de suivi publicitaires. Seuls des cookies techniques
+            nécessaires au fonctionnement du site peuvent être utilisés (par exemple, pour mémoriser
+            vos préférences de navigation).
+          </p>
+
+          <h2>Vos droits</h2>
+          <p>
+            Conformément au RGPD, vous disposez des droits suivants :
+          </p>
+          <ul>
+            <li><strong>Droit d'accès :</strong> connaître les données vous concernant</li>
+            <li><strong>Droit de rectification :</strong> corriger des données inexactes</li>
+            <li><strong>Droit à l'effacement :</strong> supprimer vos données</li>
+            <li><strong>Droit à la portabilité :</strong> récupérer vos données</li>
+            <li><strong>Droit d'opposition :</strong> refuser certains traitements</li>
+          </ul>
+
+          <h2>Contact</h2>
+          <p>
+            Pour exercer vos droits ou poser une question sur cette politique,
+            contactez-nous à : <a href="mailto:noemariano28@gmail.com" class="text-blue-600 hover:underline">noemariano28@gmail.com</a>
+          </p>
+
+          <h2>Modifications</h2>
+          <p>
+            Cette politique peut être modifiée à tout moment. Les utilisateurs seront informés
+            des changements importants par email ou via une notification sur le site.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
